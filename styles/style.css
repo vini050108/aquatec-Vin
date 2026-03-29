@@ -1,0 +1,291 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+}
+
+
+.header {
+    background-color: #000;
+    border-bottom: 3px solid #32b9cd;
+    padding: 15px 0;
+}
+
+.titulo {
+    color: #32b9cd;
+    flex-grow: 1;
+    margin: 0;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    color: #e3b062;
+    gap: 20px;
+    align-items: center;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: inherit;
+    font-weight: bold;
+}
+
+.agora a {
+    color: #e3b062;
+    border-bottom: 2px solid #e3b062;
+}
+
+
+.banner {
+    background-image: url("../assets/imgs/bg-jelly-fish-para-home.png"); 
+    background-size: cover;
+    background-position: center;
+    height: 400px; 
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.banner p {
+    font-size: 40px;
+    line-height: 1.2;
+}
+
+.banner b {
+    color: #fff;
+    font-weight: 900;
+}
+
+
+.banner .container {
+    justify-content: flex-start;
+    display: flex;
+    flex-wrap: wrap; 
+}
+
+
+.banner p {
+    font-size: 36px; 
+    line-height: 1.2; 
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    width: 100%; 
+}
+
+
+.banner p span {
+    display: block; 
+    font-weight: 900; 
+    color: #fff; 
+    width: 100%;
+}
+
+.banner p::before {
+    content: " ";
+    display: inline; 
+}
+
+
+.banner p span:first-child::after {
+  content: '\A'; 
+  white-space: pre; 
+}
+
+.banner p span:last-child::after {
+  content: '\A';
+  white-space: pre; 
+}
+
+
+.social {
+    background-color: #e5e5e5;
+    padding: 50px 0;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    text-align: center;
+}
+
+.box {
+    flex: 1;
+    padding: 20px;
+}
+
+.box img {
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+.pink {
+    color: #e6005a; 
+    margin: 10px 0;
+}
+
+
+.footer {
+    background-color: #32b9cd;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.footer .container {
+    justify-content: center;
+    flex-direction: column;
+}
+
+.footer h4 {
+    margin: 0;
+    font-weight: 300;
+}
+
+.login {
+    background-image: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card-login {
+    background-color: #ebebeb;
+    width: 500px;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30%;
+}
+
+.card-login h2 {
+    color: #e6005a;
+    margin-bottom: 20px;
+    align-self: center;
+}
+
+
+.formulario {
+    width: 100%;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.campo span {
+    color: #e6005a;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.campo input {
+    border: 2px solid #32b9cd; 
+    border-radius: 10px;
+    padding: 10px;
+    outline: none;
+}
+
+
+.botao {
+    background-color: #e6005a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    width: 120px;
+    cursor: pointer;
+    font-weight: bold;
+    margin: 20px auto 0;
+    display: block;
+}
+
+.card-cadastro {
+    background-color: #ebebeb;
+    width: 500px;
+    padding: 30px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-left: 30%;
+}
+
+
+.card-cadastro {
+    background-color: #ebebeb;
+    width: 600px; 
+    padding: 35px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card-cadastro h2 {
+    color: #e6005a;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+
+.card-cadastro .formulario {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px; 
+}
+
+.card-cadastro .campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-cadastro .campo span {
+    color: #e6005a;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.card-cadastro input {
+    border: 2px solid #32b9cd;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.card-cadastro .botao {
+    background-color: #e6005a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    align-self: center; 
+    margin-top: 15px;
+}
+
